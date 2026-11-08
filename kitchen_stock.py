@@ -22,6 +22,14 @@ def use_eggs(available_eggs, eggs_to_use):
 use_eggs(available_eggs, 1)
 print(available_eggs)
 
+def use_flour(available_flour,flour_to_use):
+    if flour_to_use > available_flour:
+        print('The kitchen does not have enough flour.')
+        return available_flour
+
+    print(f'{flour_to_use} flour(s) used out of {available_flour} available.')
+    return available_flour - flour_to_use
+
 def make_fried_egg(available_eggs):
     has_enough_eggs = available_eggs >= 1
 
