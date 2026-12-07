@@ -38,6 +38,8 @@ def use_sugar(available_sugar, sugar_to_use):
     print(f'{sugar_to_use} sugar(s) used out of {available_sugar} available.')
     return available_sugar - sugar_to_use
 
+available_sugar = use_sugar(available_sugar, 1)
+print(available_sugar)
 
 def make_fried_egg(available_eggs):
     has_enough_eggs = available_eggs >= 1
