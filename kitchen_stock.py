@@ -11,14 +11,18 @@ def check_kitchen_stock():
 
 check_kitchen_stock()
 
+
 def use_eggs(available_eggs, eggs_to_use):
+    if eggs_to_use <= 0:
+        print('Please enter a quantity greater than 0.')
+        return available_eggs
+
     if eggs_to_use > available_eggs:
         print('The kitchen does not have enough eggs.')
         return available_eggs
 
     print(f'{eggs_to_use} egg(s) used out of {available_eggs} available.')
     return available_eggs - eggs_to_use
-
 
 
 def use_flour(available_flour, flour_to_use):
