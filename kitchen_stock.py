@@ -19,8 +19,6 @@ def use_eggs(available_eggs, eggs_to_use):
     print(f'{eggs_to_use} egg(s) used out of {available_eggs} available.')
     return available_eggs - eggs_to_use
 
-available_eggs = use_eggs(available_eggs, 1)
-print(available_eggs)
 
 def use_flour(available_flour,flour_to_use):
     available_flour = use_flour(available_flour, 1)
