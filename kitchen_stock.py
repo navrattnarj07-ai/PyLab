@@ -29,6 +29,16 @@ def use_flour(available_flour,flour_to_use):
     print(f'{flour_to_use} flour(s) used out of {available_flour} available.')
     return available_flour - flour_to_use
 
+
+def use_sugar(available_sugar, sugar_to_use):
+    if sugar_to_use > available_sugar:
+        print('The kitchen does not have enough sugar.')
+        return available_sugar
+
+    print(f'{sugar_to_use} sugar(s) used out of {available_sugar} available.')
+    return available_sugar - sugar_to_use
+
+
 def make_fried_egg(available_eggs):
     has_enough_eggs = available_eggs >= 1
 
