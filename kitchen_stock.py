@@ -29,7 +29,7 @@ def use_flour(available_flour, flour_to_use):
     print(f'{flour_to_use} flour(s) used out of {available_flour} available.')
     return available_flour - flour_to_use
 
-
+available_flour = use_flour(available_flour, 1)
 
 def use_sugar(available_sugar, sugar_to_use):
     if sugar_to_use > available_sugar:
