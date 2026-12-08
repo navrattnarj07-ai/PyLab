@@ -20,8 +20,9 @@ else:
 print(f"You choosed {reverseDict[you]} and computer choosed {reverseDict[computer]}. ")
 
 if you == computer:
-    print("Its a draw. ")
+    print("It's a draw.")
 else:
+    
     if (computer == -1) and (you==0): #-1
         print("You won.")
     elif (computer == -1) and (you == 1): #-2
