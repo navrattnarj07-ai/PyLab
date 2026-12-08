@@ -12,7 +12,10 @@ youstr = input("Enter your choice: ").lower()
 yourDict = {"stone": -1,"paper": 0,"scissor":1}
 reverseDict = {-1:"stone",0:"paper",1:"scissor"}
 
-you = yourDict[youstr]
+if youstr not in yourDict:
+    print("Invalid choice! Please enter stone, paper, or scissor.")
+else:
+    you = yourDict[youstr]
 
 print(f"You choosed {reverseDict[you]} and computer choosed {reverseDict[computer]}. ")
 
