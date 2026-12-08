@@ -17,29 +17,29 @@ if youstr not in yourDict:
 else:
     you = yourDict[youstr]
 
-print(f"You choosed {reverseDict[you]} and computer choosed {reverseDict[computer]}. ")
+    print(f"You choosed {reverseDict[you]} and computer choosed {reverseDict[computer]}. ")
 
-if you == computer:
-    print("It's a draw.")
-else:
-    
-    if (computer == -1) and (you==0): #-1
-        print("You won.")
-    elif (computer == -1) and (you == 1): #-2
-        print("Computer won. ")
-        print("You lost. ")
-    elif (computer == 0) and (you == -1): #1
-        print("Computer won. ")
-        print("You lost. ")
-    elif (computer == 0) and (you == 1): #-1
-        print("You won.")
-    elif (computer == 1) and (you == -1): # 2
-        print("You won. ")
-    elif (computer == 1) and (you == 0): #1
-        print("Computer won. ")
-        print("You lost. ")
+    if you == computer:
+        print("It's a draw.")
     else:
-        print("Something went wrong.")
+        
+        if (computer == -1) and (you==0): #-1
+            print("You won.")
+        elif (computer == -1) and (you == 1): #-2
+            print("Computer won. ")
+            print("You lost. ")
+        elif (computer == 0) and (you == -1): #1
+            print("Computer won. ")
+            print("You lost. ")
+        elif (computer == 0) and (you == 1): #-1
+            print("You won.")
+        elif (computer == 1) and (you == -1): # 2
+            print("You won. ")
+        elif (computer == 1) and (you == 0): #1
+            print("Computer won. ")
+            print("You lost. ")
+        else:
+            print("Something went wrong.")
 
 
 
