@@ -9,6 +9,9 @@ Scissor = 1
 '''
 play_again = "yes"
 
+your_score = 0
+computer_score = 0
+
 while play_again == "yes":
 
     computer = random.choice([-1,0,1])
@@ -26,24 +29,35 @@ while play_again == "yes":
         if you == computer:
             print("It's a draw.")
         else:
-            
-            if (computer == -1) and (you==0): #-1
+            if(computer - you == -1 or computer - you == 2):
                 print("You won.")
-            elif (computer == -1) and (you == 1): #-2
-                print("Computer won. ")
-                print("You lost. ")
-            elif (computer == 0) and (you == -1): #1
-                print("Computer won. ")
-                print("You lost. ")
-            elif (computer == 0) and (you == 1): #-1
-                print("You won.")
-            elif (computer == 1) and (you == -1): # 2
-                print("You won. ")
-            elif (computer == 1) and (you == 0): #1
-                print("Computer won. ")
-                print("You lost. ")
+                your_score+=1
             else:
-                print("Something went wrong.")
+                print("Computer won.")
+                computer_score+=1
+            
+            # if (computer == -1) and (you==0): #-1
+            #     print("You won.")
+            # elif (computer == -1) and (you == 1): #-2
+            #     print("Computer won. ")
+            #     print("You lost. ")
+            # elif (computer == 0) and (you == -1): #1
+            #     print("Computer won. ")
+            #     print("You lost. ")
+            # elif (computer == 0) and (you == 1): #-1
+            #     print("You won.")
+            # elif (computer == 1) and (you == -1): # 2
+            #     print("You won. ")
+            # elif (computer == 1) and (you == 0): #1
+            #     print("Computer won. ")
+            #     print("You lost. ")
+            # else:
+            #     print("Something went wrong.")
+
+    print("\n----- SCOREBOARD -----")
+    print(f"Your score: {your_score}")
+    print(f"Computer score: {computer_score}")
+    print("----------------------")
 
     play_again = input("Do you want to play again? (yes/no): ").lower()
     print()
