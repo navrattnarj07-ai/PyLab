@@ -21,6 +21,21 @@ A basic ticket-pricing simulation with eligibility checks, discounts, seat-based
 
 **Concepts:** Conditional statements, comparison operators, Boolean logic, and arithmetic.
 
+
+### 4. ✊ Stone Paper Scissors — `stone_paper_scissors.py`
+
+A Python-based Stone Paper Scissors game where the player competes against the computer.
+
+**Features:**
+- Random computer choices
+- Input validation to handle invalid choices
+- Play Again option to play multiple rounds
+- Score tracking for both player and computer
+- Scoreboard displayed after every round
+
+**Concepts:** Random module, dictionaries, conditional statements, while loops, variables, and input validation.
+
+
 ## 🎯 What I'm Learning
 
 - Python fundamentals
