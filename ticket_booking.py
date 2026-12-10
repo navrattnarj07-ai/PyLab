@@ -1,7 +1,7 @@
 base_price = 15
 age = int(input("Enter your age: "))
-seat_type = 'Gold'
-show_time = 'Evening'
+seat_type = input("Enter seat type (Premium/Gold/Regular): ").capitalize()
+show_time = input("Enter show time (Morning/Afternoon/Evening): ").capitalize()
 
 if age > 17:
     print('User is eligible to book a ticket')
@@ -11,8 +11,7 @@ if age >= 21:
 else:
     print('User is not eligible for Evening shows')
 
-is_member = False
-is_weekend = False
+is_member = input("Are you a member? (yes/no): ").lower() == "yes"
 
 discount = 0
 if is_member and age >= 21:
