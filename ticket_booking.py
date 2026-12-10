@@ -1,6 +1,12 @@
 base_price = 15
 age = int(input("Enter your age: "))
-seat_type = input("Enter seat type (Premium/Gold/Regular): ").capitalize()
+
+seat_type = input("Enter seat type (Premium/Gold/Regular): ").strip().capitalize()
+
+while seat_type not in ['Premium', 'Gold', 'Regular']:
+    print("Invalid seat type! Please try again.")
+    seat_type = input("Enter seat type (Premium/Gold/Regular): ").strip().capitalize()
+
 show_time = input("Enter show time (Morning/Afternoon/Evening): ").capitalize()
 
 
@@ -34,7 +40,7 @@ else:
     print('No extra charges will be applied')
 print('Extra charges:', extra_charges)
 
-if age >= 21 or age >= 18 and (show_time != 'Evening' or is_member):
+if age >= 18:
     print('Ticket booking condition satisfied')
 
     service_charges = 0
