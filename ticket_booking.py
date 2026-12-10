@@ -6,9 +6,13 @@ seat_type = input("Enter seat type (Premium/Gold/Regular): ").strip().capitalize
 while seat_type not in ['Premium', 'Gold', 'Regular']:
     print("Invalid seat type! Please try again.")
     seat_type = input("Enter seat type (Premium/Gold/Regular): ").strip().capitalize()
-    
-show_time = input("Enter show time (Morning/Afternoon/Evening): ").capitalize()
 
+show_time = input("Enter show time (Morning/Afternoon/Evening): ").strip().capitalize()
+
+while show_time not in ['Morning', 'Afternoon', 'Evening']:
+    print("Invalid show time! Please try again.")
+    show_time = input("Enter show time (Morning/Afternoon/Evening): ").strip().capitalize()
+    
 is_member = input("Are you a member? (yes/no): ").lower() == "yes"
 is_weekend = input("Is the show on a weekend? (yes/no): ").lower() == "yes"
 
