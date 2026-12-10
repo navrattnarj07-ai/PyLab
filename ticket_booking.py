@@ -12,6 +12,7 @@ else:
     print('User is not eligible for Evening shows')
 
 is_member = input("Are you a member? (yes/no): ").lower() == "yes"
+is_weekend = input("Is the show on a weekend? (yes/no): ").lower() == "yes"
 
 discount = 0
 if is_member and age >= 21:
