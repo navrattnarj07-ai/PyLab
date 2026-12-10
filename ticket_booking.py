@@ -1,5 +1,10 @@
 base_price = 15
+
 age = int(input("Enter your age: "))
+
+while age <= 0:
+    print("Invalid age! Please enter a valid age.")
+    age = int(input("Enter your age: "))
 
 seat_type = input("Enter seat type (Premium/Gold/Regular): ").strip().capitalize()
 
@@ -12,9 +17,22 @@ show_time = input("Enter show time (Morning/Afternoon/Evening): ").strip().capit
 while show_time not in ['Morning', 'Afternoon', 'Evening']:
     print("Invalid show time! Please try again.")
     show_time = input("Enter show time (Morning/Afternoon/Evening): ").strip().capitalize()
-    
-is_member = input("Are you a member? (yes/no): ").lower() == "yes"
-is_weekend = input("Is the show on a weekend? (yes/no): ").lower() == "yes"
+
+member_input = input("Are you a member? (yes/no): ").strip().lower()
+
+while member_input not in ['yes', 'no']:
+    print("Please enter yes or no.")
+    member_input = input("Are you a member? (yes/no): ").strip().lower()
+
+is_member = member_input == "yes"
+
+weekend_input = input("Is the show on a weekend? (yes/no): ").strip().lower()
+
+while weekend_input not in ['yes', 'no']:
+    print("Please enter yes or no.")
+    weekend_input = input("Is the show on a weekend? (yes/no): ").strip().lower()
+
+is_weekend = weekend_input == "yes"
 
 if age >= 21 and show_time == 'Evening':
     print('User is eligible for Evening shows')
