@@ -5,7 +5,7 @@ ticket_count = 0
 
 for ticket_number in range(1, number_of_tickets + 1):
     print(f"\n========== TICKET {ticket_number} ==========")
-    
+
 age = int(input("Enter your age: "))
 
 while age <= 0:
@@ -69,7 +69,7 @@ print('Extra charges:', extra_charges)
 
 if age >= 18:
     print('Ticket booking condition satisfied')
-
+    ticket_count += 1
     service_charges = 0
     if seat_type == 'Premium':
         service_charges = 5
@@ -91,4 +91,7 @@ if age >= 18:
 else:
     print('Ticket booking failed due to restrictions')
 
-    
+print("\n========== BOOKING SUMMARY ==========")
+print("Total tickets requested:", number_of_tickets)
+print("Successfully booked:", ticket_count)
+print("Booking failed:", number_of_tickets - ticket_count)  
