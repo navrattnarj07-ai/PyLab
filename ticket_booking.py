@@ -73,7 +73,9 @@ if age >= 18:
         service_charges = 1
     print('Service charges:', service_charges)
 
-    final_price = ((base_price + extra_charges + service_charges) - discount)
+    total_price = base_price + extra_charges + service_charges
+
+    final_price = total_price - discount
 
     print(f"Final price of ticket: {final_price}")
 
