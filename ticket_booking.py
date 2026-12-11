@@ -1,8 +1,11 @@
 base_price = 15
 
 number_of_tickets = int(input("How many tickets do you want to book? "))
+ticket_count = 0
 
-
+for ticket_number in range(1, number_of_tickets + 1):
+    print(f"\n========== TICKET {ticket_number} ==========")
+    
 age = int(input("Enter your age: "))
 
 while age <= 0:
