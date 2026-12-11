@@ -71,13 +71,16 @@ if age >= 18:
         service_charges = 3
     else:
         service_charges = 1
-    print('Service charges:', service_charges)
-
     total_price = base_price + extra_charges + service_charges
-
     final_price = total_price - discount
 
-    print(f"Final price of ticket: {final_price}")
+    print("\n------ TICKET SUMMARY ------")
+    print("Base Price:", base_price)
+    print("Extra Charges:", extra_charges)
+    print("Service Charges:", service_charges)
+    print("Discount:", discount)
+    print("----------------------------")
+    print("Final Price:", final_price)
 
 else:
     print('Ticket booking failed due to restrictions')
