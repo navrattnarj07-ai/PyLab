@@ -2,6 +2,7 @@ base_price = 15
 
 number_of_tickets = int(input("How many tickets do you want to book? "))
 ticket_count = 0
+total_revenue = 0
 
 for ticket_number in range(1, number_of_tickets + 1):
     print(f"\n========== TICKET {ticket_number} ==========")
@@ -69,6 +70,8 @@ for ticket_number in range(1, number_of_tickets + 1):
         total_price = base_price + extra_charges + service_charges
         final_price = total_price - discount
 
+        total_revenue += final_price
+
         print("\n------ TICKET SUMMARY ------")
         print("Base Price:", base_price)
         print("Extra Charges:", extra_charges)
@@ -84,3 +87,4 @@ print("\n========== BOOKING SUMMARY ==========")
 print("Total tickets requested:", number_of_tickets)
 print("Successfully booked:", ticket_count)
 print("Booking failed:", number_of_tickets - ticket_count)  
+print("Total revenue: ₹", total_revenue)
